@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iesha's Tax Solutions</title>
+<style>
+:root{--pink:#f7dce8;--deep:#9b3f68;--gold:#c49a45;--ink:#34242c;--cream:#fffaf7}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+header{background:linear-gradient(120deg,#f8e3ec,#fff8f0);padding:22px 7%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:2px solid var(--gold)}
+.brand{font-family:Georgia,serif;color:var(--deep);font-size:clamp(23px,4vw,34px);font-weight:bold}
+nav a{color:var(--deep);text-decoration:none;margin:0 9px;font-weight:bold}
+.hero{text-align:center;padding:82px 7% 76px;background:linear-gradient(135deg,#fff7f7,#f5d9e5)}
+.eyebrow{color:var(--gold);font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+h1{font-family:Georgia,serif;color:var(--deep);font-size:clamp(36px,6vw,58px);line-height:1.12;margin:12px auto;max-width:850px}
+.hero p{font-size:19px;max-width:680px;margin:18px auto 28px}
+.btn{display:inline-block;background:var(--deep);color:white;padding:13px 23px;border-radius:28px;text-decoration:none;font-weight:bold;border:0;cursor:pointer}
+section{padding:58px 7%;max-width:1120px;margin:auto}
+h2{font-family:Georgia,serif;color:var(--deep);font-size:34px;text-align:center;margin:0 0 28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:white;border:1px solid #ead4dc;border-top:4px solid var(--gold);padding:25px;border-radius:14px;box-shadow:0 5px 18px #5a26300d}
+.card h3{color:var(--deep);margin-top:0}
+.note{text-align:center;max-width:760px;margin:auto}
+#contact{background:#fff0f5;max-width:none}
+form{max-width:650px;margin:0 auto;background:white;padding:26px;border-radius:14px;border:1px solid #ead4dc}
+label{display:block;font-weight:bold;margin:13px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d9c6cd;border-radius:8px;font:inherit}
+textarea{min-height:110px}
+.small{font-size:13px;color:#66545c}
+footer{text-align:center;padding:25px;background:#4b2939;color:white}
+footer a{color:#ffe5ef}
+@media(max-width:600px){header{justify-content:center;text-align:center}nav{width:100%}nav a{display:inline-block;margin:5px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Iesha's Tax Solutions</div>
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section class="hero">
+  <div class="eyebrow">Personal • Professional • Convenient</div>
+  <h1>Making Tax Time Easier</h1>
+  <p>Tax preparation support for individuals and self-employed filers. Get started by requesting information about the services you need.</p>
+  <a class="btn" href="#contact">Request Information</a>
+</section>
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="cards">
+    <article class="card"><h3>Individual Tax Returns</h3><p>Tax preparation assistance for individuals and families.</p></article>
+    <article class="card"><h3>Self-Employed Filers</h3><p>Tax preparation assistance for independent workers and small business owners.</p></article>
+    <article class="card"><h3>Tax Preparation Support</h3><p>Have a question? Send an inquiry and let us know how we can help.</p></article>
+  </div>
+</section>
+<section id="about">
+  <h2>About Iesha's Tax Solutions</h2>
+  <p class="note">Our goal is to make getting started with tax preparation simple and convenient. Contact us to ask about services, next steps, and availability.</p>
+</section>
+<section id="contact">
+  <h2>Request Tax Preparation Information</h2>
+  <p class="note">Complete the form below and we’ll follow up using the contact information you provide.</p>
+  <form name="client-inquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+    <input type="hidden" name="form-name" value="client-inquiry">
+    <p hidden><label>Do not fill this out: <input name="bot-field"></label></p>
+    <label for="name">Full name</label><input id="name" name="name" autocomplete="name" required>
+    <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required>
+    <label for="phone">Phone number (optional)</label><input id="phone" name="phone" type="tel" autocomplete="tel">
+    <label for="service">What type of help do you need?</label>
+    <select id="service" name="service" required><option value="">Choose one</option><option>Individual tax return</option><option>Self-employed tax return</option><option>General question</option><option>Not sure yet</option></select>
+    <label for="message">Message (optional)</label><textarea id="message" name="message" placeholder="Tell us how we can help."></textarea>
+    <p class="small">For your security, do not include Social Security numbers, bank details, or tax documents in this form or by regular email.</p>
+    <button class="btn" type="submit">Send My Request</button>
+  </form>
+</section>
+</main>
+<footer>
+  <strong>Iesha's Tax Solutions</strong><br>
+  <a href="mailto:ieshastaxsolutions@gmail.com">ieshastaxsolutions@gmail.com</a> · 910-625-1181
+</footer>
+</body>
+</html>
